@@ -1,0 +1,10 @@
+
+
+<form  [formGroup]="todoForm" (ngSubmit)="ontodoadd()">
+    <div class="form-group">
+        <label for="todoItem">todoItem</label>
+        <input id="todoItem" class="form-control" formControlName="todoItem" type="text">
+    </div>
+
+    <button class="btn btn-sm btn-primary" >Add Todo</button>
+</form>
