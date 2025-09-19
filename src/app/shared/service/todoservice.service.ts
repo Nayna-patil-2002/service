@@ -41,7 +41,7 @@ export class TodoserviceService {
    removetodo(Id:string){
      let getIndex=this.todoArr.findIndex(todo=>todo.todoId===Id)
      console.log(getIndex)
-     this.todoArr.splice(getIndex)
+     this.todoArr.splice(getIndex, 1)
    }
 
 

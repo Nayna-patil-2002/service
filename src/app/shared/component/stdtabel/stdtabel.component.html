@@ -1,0 +1,36 @@
+
+
+ <div class="table-responsive">
+    <table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Sr.No.</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Grade</th>
+            <th>Marks</th>
+            <th>Edit</th>
+            <th>Remove</th>
+        </tr>
+    </thead>
+    <tbody *ngFor="let std of stdObj else let i=index">
+        <tr>
+           <td>{{i+1}}</td>
+           <td>{{std.name}}</td>
+           <td>{{std.age}}</td>
+           <td>{{std.grade}}</td>
+           <td>{{std.marks}}</td>
+            <td>
+                <button class="btn btn-sm btn-primary">Edit</button>
+
+            </td>
+            <td>
+                <button class="btn btn-sm btn-danger" (click)="onRemove('std.id')">Remove</button>
+                
+            </td>
+        </tr>
+    </tbody>
+ </table>
+
+
+ </div>

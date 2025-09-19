@@ -1,0 +1,29 @@
+
+
+<div class="card">
+    <div class="card-body">
+        <form [formGroup]="stdForm" (ngSubmit)="onStdAdd()">
+    <div class="form-group">
+        <label for="id">Sr.No.</label>
+        <input class="form-control" id="id" type="text" formControlName="id">
+    </div>
+     <div class="form-group">
+        <label for="name">Name</label>
+        <input class="form-control" id="name" type="text" formControlName="name">
+    </div>
+     <div class="form-group">
+        <label for="id">Age</label>
+        <input class="form-control" id="age" type="text" formControlName="age">
+    </div>
+     <div class="form-group">
+        <label for="id">Grade</label>
+        <input class="form-control" id="grade" type="text" formControlName="grade">
+    </div>
+     <div class="form-group">
+        <label for="marks">Marks</label>
+        <input class="form-control" id="marks" type="text" formControlName="marks">
+    </div>
+    <button class="btn btn-sm btn-primary">Add student</button>
+</form>
+    </div>
+</div>

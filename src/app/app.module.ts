@@ -9,14 +9,20 @@ import { TodolistComponent } from './shared/component/todolist/todolist.componen
 import { ReactiveFormsModule } from '@angular/forms';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { MaterialModule } from './material/material.module';
+import { StdformComponent } from './shared/component/stdform/stdform.component';
+
+import { StdtabelComponent } from './shared/component/stdtabel/stdtabel.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     TododashbordComponent,
     TodoFormComponent,
-    TodolistComponent
-  ],
+    TodolistComponent,
+    StdformComponent,
+   
+    StdtabelComponent,
+      ],
   imports: [
     BrowserModule,
     AppRoutingModule,

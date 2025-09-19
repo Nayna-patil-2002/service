@@ -3,6 +3,7 @@ import { FormControl, FormGroup, Validators } from '@angular/forms';
 import { TodoserviceService } from '../../service/todoservice.service';
 import { Itodo } from '../../model/todoarr';
 import { UuidService } from '../../service/uuid.service';
+import { SnackabrService } from '../../service/snackabr.service';
 
 @Component({
   selector: 'app-todo-form',
@@ -13,7 +14,8 @@ export class TodoFormComponent implements OnInit {
    todoForm!:FormGroup
   constructor(
     private _todoservice:TodoserviceService,
-    private _uuid:UuidService
+    private _uuid:UuidService,
+    private _snackbar:SnackabrService
   ) { }
 
   ngOnInit(): void {
@@ -34,6 +36,7 @@ export class TodoFormComponent implements OnInit {
      this._todoservice.createTodo(todoObj)
 
        this.todoForm.reset()
+       this._snackbar.openSnackbar(`This todo with ${todoObj.todoId} added succesfully. `)
    }
   }
 
